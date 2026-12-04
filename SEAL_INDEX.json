@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e484-oel-joint-identification-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/",
+   "decision_id": "fd_6d1b3cedf1c040a19bcc4a34",
+   "ip_flagged": 0,
+   "merkle_root": "0bf50ce98ba2cc406fb6b62881960e7e0286666639643603448d2cacff0c3148",
+   "seal_label": "OMEGA-000001023",
+   "seal_number": 1023,
+   "sealed_at": "2026-11-30T14:42:06Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_oel4_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

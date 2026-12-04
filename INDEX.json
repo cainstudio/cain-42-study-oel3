@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e484-oel-joint-identification-2026-11-30",
+  "seal": "OMEGA-000001023",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T14:42:06Z",
+  "sealed_merkle_root": "0bf50ce98ba2cc406fb6b62881960e7e0286666639643603448d2cacff0c3148",
+  "root_matches": true,
+  "study_verdict": "JOINT_IDENTIFICATION_PARTIAL"
+ }
+]
